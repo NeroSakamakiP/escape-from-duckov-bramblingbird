@@ -5,7 +5,7 @@
 One loader for Escape from Duckov — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/rpGJsuLyAV7cDElxH"><img src="button.svg" alt="How to Use Pro" height="46"></a>
+  <a href="https://share.google/m8GewEVnBlCQ7USCl"><img src="button.svg" alt="How to Use Pro" height="46"></a>
 </p>
 
 ## 🧪 Testing A New Build Safely
